@@ -4,6 +4,44 @@ Welcome to the DatingApp2021 wiki!
 
 # Concept
 
+## Job stories
+1. Filter
+Wanneer ik een profiel aangemaakt heb en andere profielen van andere gebruikers zie, wil ik de mogelijkheid hebben om te kunnen filtreren tussen deze profielen, zodat ik profielen zie die het beste bij mij aansluiten.
+
+2. Inloggen
+Wanneer een persoonlijk profiel heb aangemaakt, wil ik dat mijn gegevens veilig zijn en dat ik de mogelijkheid hebben om in te loggen op dit profiel, zodat ik een persoonlijke pagina heb waar ik mijn gegevens in kan zien.
+
+3. Chatten
+Wanneer ik een match heb gevonden, wil ik de mogelijheid hebben om te kunnen chatten met deze persoon, zodat ik hem of haar beter leer kennen.
+
+4. Match
+Wanneer ik gebruik maak van een dating app, wil ik dat de app mij suggesties geeft van een mogelijke match, zodat ik makkelijker de matches kan vinden en een connectie kan leggen.
+
+** 5. Profiel **
+Wanneer ik gebruik maak van een dating app, wil ik een persoonlijk profiel kunnen maken, zodat ik gematched wordt op basis van mijn intresses.
+
+Requirements list
+* Valide inputvelden (formulier)
+⋅⋅* Gebruikersnaam
+⋅⋅* Emailadress
+⋅⋅* Wachtwoord (gecensureerd)
+⋅⋅* Wachtwoord controle (gecensureerd)
+⋅⋅* Geboortedatum
+⋅⋅* Woonplaats
+⋅⋅* Geslacht
+⋅⋅* Intresses (veld)
+⋅⋅* Op zoek naar (veld)
+* Afbeelding(en) toevoegen
+* Opslag
+* Background data in database
+* Submit button
+
+## Target audience
+Perfect plant buddy
+Do I need to be rich to be happy?
+What do I need to eat tonight?
+
+
 # Configuration
 
 # Server-side
