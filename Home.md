@@ -37,8 +37,20 @@ Centralized Version Control Systems = Een single server die alle versie bestande
 Distributed Version Control Systems (DVCSs) = De gebruikers hebben de repository van de server lokaal opgeslagen. Zo ontstaan er meerdere "clonen" van de server, die wanneer de server corrupt raakt kan herstellen. Dit wordt toegepast bij Git. 
 
 ## Git
-Git slaat zijn data op in "snapshots", elke keer wanneer je "commit", of de staat van je project opslaat, maakt Git een foto van hoe je bestanden er uitzien op dat moment. Vervolgens kijkt hij welke files niet zijn veranderd en slaat deze niet op omdat deze van de vorige versie al is opgeslagen. Git ziet zijn data meer als "stream of snapshots".
+Git slaat zijn data op in "snapshots", elke keer wanneer je "commit", of de staat van je project opslaat, maakt Git een foto van hoe je bestanden er uitzien op dat moment. Vervolgens kijkt hij welke files niet zijn veranderd en slaat deze niet op omdat deze van de vorige versie al is opgeslagen. Git ziet zijn data meer als "stream of snapshots". 
 
+De drie staten
+Modified = betekend dat het bestand is veranderd maar nog niet is gecommit.
+Staged = betekend dat het bestand is gemarkeerd om gecommit te worden in de huidige versie.
+Committed = betekend dat de data veilig is opgeborgen in de lokale database.
+
+```
+git add * [dit is de file die je wilt commiten]
+git commit
+git push
+
+npm init -yes [toont inhoud van package.json]
+```
 
 # Meta
 
