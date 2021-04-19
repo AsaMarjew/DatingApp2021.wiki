@@ -17,10 +17,10 @@ Wanneer ik een match heb gevonden, wil ik de mogelijheid hebben om te kunnen cha
 4. Match
 Wanneer ik gebruik maak van een dating app, wil ik dat de app mij suggesties geeft van een mogelijke match, zodat ik makkelijker de matches kan vinden en een connectie kan leggen.
 
-5. Profiel
-Wanneer ik gebruik maak van een dating app, wil ik een persoonlijk profiel kunnen maken, zodat ik gematched wordt op basis van mijn intresses.
+5. Profiel (aanpassen)
+Wanneer ik gebruik maak van een dating app, wil ik een persoonlijk profiel kunnen maken en aanpassen, zodat ik gematched wordt op basis van mijn intresses.
 
-### Profiel
+### Profiel (aanpassen)
 Requirements list
 * Valide inputvelden (formulier): 
  Wachtwoord (gecensureerd),
@@ -82,13 +82,21 @@ Modified = betekend dat het bestand is veranderd maar nog niet is gecommit.
 Staged = betekend dat het bestand is gemarkeerd om gecommit te worden in de huidige versie.
 Committed = betekend dat de data veilig is opgeborgen in de lokale database.
 
-```
-git add * [dit is de file die je wilt commiten]
-git commit
-git push
+> Tip: Probeer zo vaak mogelijk te committen tussen het werken door. Denk aan 5 á 6 kleine commits tussendoor en aan het einde van de werkdag een grote commit.
 
-npm init -yes [toont inhoud van package.json]
-```
+Branch
+Een branch is een vertakking van je main project, dit wordt een nieuwe omgeving. Hier kun je vrijuit nieuwe ideeën uitwerken zonder dat het de main branch aangetast wordt. De commits komen ook op de aftakking en wanneer je uitwerking klaar is kan deze gecontroleerd worden door andere waarmee je samen werkt om vervolgens toe te voegen aan de main branch.
+
+License
+Een license is nodig wanneer de ontwikkelaar van een project wilt dat zijn of haar code open source wordt. Open source betekend dat iedereen vrij is om de geschreven code te gebruiken, studeren, aan te passen en te distributeren naar zijn of haar eigen project. Standaard valt geschreven code onder de copy-write wet, waarbij het dus illegaal is geschreven code door een ander te gebruiken. Een open source license kan overgenomen worden van via [choosealicense.com](https://choosealicense.com/), er zijn een aantal gestandaardiseerde licenties.
+
+
+### Cheat sheet
+Gebruik `git add file_name` of `git add *` om bestanden toe te voegen aan modified files.
+Gebruik `git commit` om deze bestanden op te bergen in de lokale database.
+Gebruik `git push` om de bestanden op de lokale database toe te voegen aan de online database van de Github.
+Gebruik `npm init -yes` om de inhoud van de package.json weer te geven.
+
 
 # Meta
 
