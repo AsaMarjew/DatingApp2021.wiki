@@ -17,20 +17,21 @@ Wanneer ik een match heb gevonden, wil ik de mogelijheid hebben om te kunnen cha
 4. Match
 Wanneer ik gebruik maak van een dating app, wil ik dat de app mij suggesties geeft van een mogelijke match, zodat ik makkelijker de matches kan vinden en een connectie kan leggen.
 
-** 5. Profiel **
+5. Profiel
 Wanneer ik gebruik maak van een dating app, wil ik een persoonlijk profiel kunnen maken, zodat ik gematched wordt op basis van mijn intresses.
 
+### Profiel
 Requirements list
 * Valide inputvelden (formulier)
-⋅⋅* Gebruikersnaam
-⋅⋅* Emailadress
-⋅⋅* Wachtwoord (gecensureerd)
-⋅⋅* Wachtwoord controle (gecensureerd)
-⋅⋅* Geboortedatum
-⋅⋅* Woonplaats
-⋅⋅* Geslacht
-⋅⋅* Intresses (veld)
-⋅⋅* Op zoek naar (veld)
+- Gebruikersnaam
+- Emailadress
+- Wachtwoord (gecensureerd)
+- Wachtwoord controle (gecensureerd)
+- Geboortedatum
+- Woonplaats
+- Geslacht
+- Intresses (veld)
+- Op zoek naar (veld)
 * Afbeelding(en) toevoegen
 * Opslag
 * Background data in database
