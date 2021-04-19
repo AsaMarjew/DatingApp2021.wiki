@@ -22,16 +22,16 @@ Wanneer ik gebruik maak van een dating app, wil ik een persoonlijk profiel kunne
 
 ### Profiel
 Requirements list
-* Valide inputvelden (formulier)
-- Gebruikersnaam
-- Emailadress
-- Wachtwoord (gecensureerd)
-- Wachtwoord controle (gecensureerd)
-- Geboortedatum
-- Woonplaats
-- Geslacht
-- Intresses (veld)
-- Op zoek naar (veld)
+* Valide inputvelden (formulier): 
+ Gebruikersnaam,
+ Emailadress,
+ Wachtwoord (gecensureerd),
+ Wachtwoord controle (gecensureerd),
+ Geboortedatum,
+ Woonplaats,
+ Geslacht,
+ Intresses (veld),
+ Op zoek naar (veld)
 * Afbeelding(en) toevoegen
 * Opslag
 * Background data in database
