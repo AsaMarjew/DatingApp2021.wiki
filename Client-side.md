@@ -26,14 +26,14 @@ for (i = 0; i < 5; i++) {
   text += "The number is " + i + "<br>";
 }
 
-## Chapter 13 - JavaScript and the Browser
+## JavaScript and the Browser
 
 De Hypertext Transfer Protocol (HTTP) is een protocol voor het ophalen van data tussen netwerken. HTTP behandelt het netwerk als een stroming waar stukjes data in terecht komen, deze dienen vervoerd te worden in de juiste volgorde en uiteindelijk bij de juiste bestemming terecht te komen. Dit vertalen naar de correcte manier is in de praktijk erg lastig.
 Transmission Control Protocol (TCP) is een protocol die hierbij helpt, het is een communicatietaal die elk apparaat verbonden met het internet spreekt. Computers kunnen met elkaar communiceren door te luistern en praten, ze moeten wel verbinding maken met dezelfde port. De luisterende computer heet de server en de verbonden computer heet de client. 
 Het World Wide Web is een set van protocollen dat ons toegang geeft tot webpagina’s in de browser. Apparaten verbonden met het Web krijgen een IP-adres, een nummer die nodig is bij het versturen van berichten naar de machine. 
 Hypertext Markup Language (HTML) is een document format voor webpagina’s, deze format bestaat uit tags (tussen < en >) met tekst. Naast de standaard HTML-attributen, kunnen er ook attributen geschreven worden met <script> die stukjes JavaScript toevoegen aan het document. Op deze manier wordt een webpagina dynamisch en zijn er veel meer functionaliteiten mogelijk. 
  
-## Chapter 14 - The Document Object Model
+## The Document Object Model
 
 De structuur die de browser gebruikt om een document weer te geven heet de document object model (DOM). Het geeft aan hoe een webpagina is opgebouwd: html – head / body – title / h1 / p enzovoort. Je kan het zien als een boomstructuur: stam, takken, bladderen (node). Op deze manier kun je ook makkelijker door de DOM navigeren door gebruik te maken van firstChild, parentNode, Siblings enzovoort, deze elementen kunnen ook gemanipuleerd worden met behulp van JavaScript. 
 Door gebruik te maken van parent, child en siblings kun je gemakkelijk gerelateerd aan elementen bepaalde wijzigingen doorvoeren. Maar er is ook een specifiekere manier, namelijk het toewijzen van ID’s. Door een ID te geven aan HTML-elementen kan je ze via JavaScript specifiek opzoeken met getElementById. De kracht hiervan is dat één enkel element aangepast wordt en daarbij is ook de zwakte besproken, omdat je zo niet een dynamische pagina hebt.
