@@ -12,10 +12,10 @@
 * Linters
 * Deployment
 # Server-side
-* [Templating engine](https://github.com/AsaMarjew/DatingApp2021/wiki/JavaScript-concepts)
+* [Templating engine](https://github.com/AsaMarjew/DatingApp2021/wiki/Templating-engine)
 * Database structure
 # Client-side
-* JavaScript concepts
+* [JavaScript concepts](https://github.com/AsaMarjew/DatingApp2021/wiki/JavaScript-concepts)
 * Component
 # Meta
 * Feedback
