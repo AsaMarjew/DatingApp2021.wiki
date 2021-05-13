@@ -1,6 +1,6 @@
 # Concept
 * [Ideas & Concept](https://github.com/AsaMarjew/DatingApp2021/wiki/Concept)
-* Job Stories
+* [Job Stories](https://github.com/AsaMarjew/DatingApp2021/wiki/Job-stories)
 * Requirements
 * Interface
 * Design & Styling
