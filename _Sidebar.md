@@ -20,4 +20,4 @@
 # Meta
 * Feedback
 * Progress
-* Resources
+* [Resources](https://github.com/AsaMarjew/DatingApp2021/wiki/Resources)
