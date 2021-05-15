@@ -5,7 +5,7 @@
 * [Interface](https://github.com/AsaMarjew/DatingApp2021/wiki/Interface)
 * Design & Styling
 # Configuration
-* Version Control
+* [Version Control](https://github.com/AsaMarjew/DatingApp2021/wiki/Version-Control)
 * Text Editor
 * Command Line
 * Coding standards
