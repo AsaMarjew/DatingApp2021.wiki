@@ -8,7 +8,7 @@
 * [Version Control](https://github.com/AsaMarjew/DatingApp2021/wiki/Version-Control)
 * Text Editor
 * Command Line
-* Coding standards
+* [Coding standards](https://github.com/AsaMarjew/DatingApp2021/wiki/Coding-standards)
 * Linters
 * Deployment
 # Server-side
