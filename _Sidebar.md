@@ -2,7 +2,7 @@
 * [Ideas & Concept](https://github.com/AsaMarjew/DatingApp2021/wiki/Ideas-&-Concept)
 * [Job Stories](https://github.com/AsaMarjew/DatingApp2021/wiki/Job-stories)
 * [Requirements](https://github.com/AsaMarjew/DatingApp2021/wiki/Requirements-list)
-* Interface
+* [Interface](https://github.com/AsaMarjew/DatingApp2021/wiki/Interface)
 * Design & Styling
 # Configuration
 * Version Control
