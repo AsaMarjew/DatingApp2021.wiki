@@ -15,7 +15,9 @@ Imagine you want to go to a museum you have never been to before, for example He
 
 The application will be called Matcheum! "Match-" because people will be matched based on their profile and "-eum" because everything is museum-based!
 
-Inspired by de museumjaarkaart.
+![Matcheum logo](https://github.com/AsaMarjew/DatingApp2021/blob/main/static/media/Matcheum_logo.png)
+
+Concept is inspired by de museumjaarkaart.
 
 # Target audience
 Target audience is people who want to visit the museum and want to exchange knowledge or just meet people during their visit. 
