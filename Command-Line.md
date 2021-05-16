@@ -19,3 +19,4 @@ Ubuntu is an operating system running with Linux. It is freely available and has
 * `man` Gives a manual of the command
 * `clear` Clears the terminal
 * `apt-get ` Command used to install and update packages
+(Rungta, 2021)
