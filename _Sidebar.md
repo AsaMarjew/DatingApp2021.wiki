@@ -7,7 +7,7 @@
 # Configuration
 * [Version Control](https://github.com/AsaMarjew/DatingApp2021/wiki/Version-Control)
 * Text Editor
-* Command Line
+* [Command Line](https://github.com/AsaMarjew/DatingApp2021/wiki/Command-Line)
 * [Coding standards](https://github.com/AsaMarjew/DatingApp2021/wiki/Coding-standards)
 * Linters
 * Deployment
