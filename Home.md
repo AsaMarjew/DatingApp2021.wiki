@@ -1,3 +1,5 @@
+![Matcheum logo](https://github.com/AsaMarjew/DatingApp2021/blob/main/static/media/Matcheum_logobar.png)
+
 Welcome to the DatingApp2021 wiki!
 
 # Introduction
