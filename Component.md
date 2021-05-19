@@ -11,9 +11,26 @@ A global variable is everywhere accessible except for in a block like a function
 
 
 # Context
+The context in JavaScript is related to objects to which a function belongs. You can access this by using the JavaScript “this” keyword, it refers to the object to which the function belongs (Chisholm, 2021).
+
+```JavaScript
+>this 
+ Window
+>this === window
+ true
+
+>function foo() {
+     console.log(this);
+ }
+>foo()
+ Window
+>window.foo()
+```
+
+We know that `window` is a global object inside the browser so that we see that window is returned in the console is only logical (Gupta, 2019).
 
 # Hoisting
-Hoisting refers to the reading behaviour of JavaScript. JavaScript interpreted code from start to end. 
+Hoisting refers to the reading behavior of JavaScript. JavaScript interpreted code from start to end. 
 
 ```JavaScript
 // The code that is written
