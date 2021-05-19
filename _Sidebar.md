@@ -16,7 +16,7 @@
 * Database structure
 # Client-side
 * [JavaScript concepts](https://github.com/AsaMarjew/DatingApp2021/wiki/JavaScript-concepts)
-* Component
+* [Component](https://github.com/AsaMarjew/DatingApp2021/wiki/Component)
 # Meta
 * Feedback
 * Progress
