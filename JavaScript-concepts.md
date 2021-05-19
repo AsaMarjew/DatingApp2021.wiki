@@ -80,5 +80,20 @@ When you entered a form and then the page for some reason reloads all your enter
 (Haverbeke, 2018d)
 
 # Higher order functions
+Abstractions give us the ability to see problems at a more abstract (higher) level because they leave out details. A function in a function in JavaScript is an example of an abstract level element and therefore they are called a higher-order function. The values in a function only exist in that function, so if there is a function in a function, the value can only be passed forward not backward. But a function can return a function as output. 
+A higher-order function is often used with a great data set. To store data efficiently you can use an array, which is very easy to read.
+
+```javascript
+{
+  name: "Coptic",
+  ranges: [[994, 1008], [11392, 11508], [11513, 11520]],
+  direction: "ltr",
+  year: -200,
+  living: false,
+  link: "https://en.wikipedia.org/wiki/Coptic_alphabet"
+}
+```
+
+With an array, you can perform a number of higher-order methods. After you loop through them with forEach you can use a variety of different methods like filer to return a new array containing only elements that met the set conditions.
 
 (Haverbeke, 2018c)
