@@ -3,3 +3,5 @@
 ## Welcome to the Matcheum wiki!
 
 Here you will find some background information, concept development, design documents, and theory about concepts that will be used in this project. 
+
+On the left you'll see a navigator bar, feel free to browse around!
