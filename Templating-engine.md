@@ -1,7 +1,7 @@
 # JavaScript Templating
 Templating keeps the logic of an application separate from the presentation, this will also keep your HTML and JS files clean. This means that the data shown on a website is implemented with the JavaScript templating language. In other words, data is translated with JavaScript from the database into HTML and shown on a browser. There are many templating libraries, I've looked at the 5 most popular ones and compared them.
 
-![Templating](https://github.com/AsaMarjew/DatingApp2021/blob/main/static/Templating.png)
+![Templating](https://github.com/AsaMarjew/DatingApp2021/blob/main/static/media/Templating.png)
 
 **Mustache**
 
