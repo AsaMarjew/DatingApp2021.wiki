@@ -62,7 +62,20 @@ There are many more events like scroll, focus, load, timers, etc.
 (Haverbeke, 2018b)
 
 # HTTP and forms
+The HTTP short for Hypertext Transfer Protocol is the mechanism through which data is requested and provided on the World Wide Web. When we enter a URL in the address bar the browser makes a request, when this result is an HTML page it refers to other different files. The browser makes multiple GET requests to get all those resources at the same time. 
+**GET**: get the specified resource.
+**POST**: send information to it. 
+Let’s look at an URL as a query string of a form that has been sending to the server.
+GET /example/message.html?name=Jean&message=Yes%3F HTTP/1.1
 
+**?**: this question mark indicates the end of the path part of the URL.
+**name=Jean** and **message=Yes**: these are the tags from the form and the values that has been entered. 
+**&**: the and sign is used to separate the pairs.
+**%3F**: is a question mark that belongs to Yes, but because it is in a query language it is the code for the question mark otherwise it will mean something different.
+**HTTP**: is the request made to submit the form.
+
+Fetch is an interface through which browser JavaScript can make HTTP requests. Calling this returns a response object with information about the server’s response. These requests can rest a lot of sensitive information that needs protection, like a password. Wrapping URLs in HTTPS makes it harder to read and tamper with. 
+When you entered a form and then the page for some reason reloads all your entered data is lost. localStorage and sessionStorage is a solution for this problem. localStorage stores your data locally forever until you clear it. sessionStorage safes it until the browser is fully closed.
 
 (Haverbeke, 2018d)
 
