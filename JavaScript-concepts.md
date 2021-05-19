@@ -1,46 +1,71 @@
-# Theorie
-## Data Structures: Objects and Arrays
+# Data Structures: Objects and Arrays
+** Data sets **
+The world is full of data that can be noted, but what do we do with all this data? To work with a lot of digital data, a way must first be found to structure and present this in the right way.
 
-**Data sets**
-De wereld zit vol met data die genoteerd kan worden, maar wat doen we met al deze data? Om te werken met veel digitale data moet er eerste een manier gevonden worden om dit op de juiste manier te structuren en presenteren. 
+** Properties **
+A series of numbers is stored as text, the property of this object is now text. But with this series it is now difficult to calculate, we would first like to split the figures and define (adjust the property) to actual figures. Every JavaScript value (value) has a property, except for the values ​​null and undefined.
+Value.x gets the property of the name “x”.
+Value [x] evaluates the expression x from a string and converts it to a string.
 
-**Properties**
-Een reeks van cijfers wordt opgeslagen als tekst, de property van dit object is nu tekst. Maar met deze reeks is nu moeilijk te rekenen, we zouden eerst de cijfers willen splitsen en definiëren (property aanpassen) naar daadwerkelijk cijfers. Elke JavaScript waarde (value) heeft een property, met uitzondering de waardes null en undefined. 
-Value.x haalt de property van de naam “x” op.
-Value[x] evalueert de uitdrukking x uit een reeks en zet dit om naar een string.
+** Methods **
+Properties with functions are called methods. Methods can perform certain functions to perform certain actions, often only the commands are visible and a lot happens behind the scenes.
 
-**Methodes**
-Properties met functies worden methodes genoemd. Methodes kunnen bepaalde functies uitvoeren om bepaalde acties uit te voeren, vaak zijn alleen de commando’s zichtbaar en gebeurd er veel achter de schermen.
+** Objects **
+Just like arrays, objects have multiple variables, only now do they have a property and a property value.
+var car = {type: "Tesla", model: "S", color: "gray"};
+In this example, type is the property and Tesla is the property value. The value is bound to the property and can thus be called up, replaced, or added.
 
-**Objecten**
-Objecten bezitten net zoals arrays meerdere variabelen, alleen hebben ze nu een property en een property value. 
-var car = {type:"Tesla", model:"S", color:"grey"};
-In dit voorbeeld is type de property en Tesla de property value. De waarde is gebonden aan de property en kan op die manier opgeroepen, vervangen of toegevoegd worden.
+** Statistics **
+Correlation is the measure of dependence between statistical variables (measure). JavaScript has built-in functions that can perform statistical calculations, including a large set of data.
 
-**Statistieken**
-Correlatie is de maat van afhankelijkheid tussen statistische variabelen (meet waarde). JavaScript heeft ingebouwde functies die statistische berekeningen kunnen uitvoeren, en dus ook met een grote set aan data.
-
-**Loops**
-Een loop is enorm handig wanneer een taak vaker herhaald moet worden. Zo kun je bijvoorbeeld code schrijven die automatisch checkt of een variabele aanwezig is ineen reeks.
-for (i = 0; i < 5; i++) {
-  text += "The number is " + i + "<br>";
+** Loops **
+A loop is very useful when a task has to be repeated more often. For example, you can write code that automatically checks whether a variable is present in a sequence.
+for (i = 0; i <5; i ++) {
+  text + = "The number is" + i + "<br>";
 }
 
-## JavaScript and the Browser
+(Haverbeke, 2018a)
 
-De **Hypertext Transfer Protocol (HTTP)** is een protocol voor het ophalen van data tussen netwerken. HTTP behandelt het netwerk als een stroming waar stukjes data in terecht komen, deze dienen vervoerd te worden in de juiste volgorde en uiteindelijk bij de juiste bestemming terecht te komen. Dit vertalen naar de correcte manier is in de praktijk erg lastig.
+# JavaScript and the Browser
+The ** Hypertext Transfer Protocol (HTTP) ** is a protocol for retrieving data between networks. HTTP treats the network as a flow in which pieces of data end up, these must be transported in the correct order and ultimately reach the correct destination. Translating this into the correct way is very difficult in practice.
 
-**Transmission Control Protocol (TCP)** is een protocol die hierbij helpt, het is een communicatietaal die elk apparaat verbonden met het internet spreekt. Computers kunnen met elkaar communiceren door te luistern en praten, ze moeten wel verbinding maken met dezelfde port. De luisterende computer heet de server en de verbonden computer heet de client. 
+** Transmission Control Protocol (TCP) ** is a protocol that helps with this, it is a communication language that any device connected to the internet speaks. Computers can communicate with each other by listening and talking, they must connect to the same port. The listening computer is called the server and the connected computer is called the client.
 
-Het **World Wide Web** is een set van protocollen dat ons toegang geeft tot webpagina’s in de browser. Apparaten verbonden met het Web krijgen een IP-adres, een nummer die nodig is bij het versturen van berichten naar de machine. 
+The ** World Wide Web ** is a set of protocols that allow us to access web pages in the browser. Devices connected to the Web are assigned an IP address, a number that is required when sending messages to the machine.
 
-**Hypertext Markup Language (HTML)** is een document format voor webpagina’s, deze format bestaat uit tags (tussen < en >) met tekst. Naast de standaard HTML-attributen, kunnen er ook attributen geschreven worden met <script> die stukjes JavaScript toevoegen aan het document. Op deze manier wordt een webpagina dynamisch en zijn er veel meer functionaliteiten mogelijk. 
- 
-## The Document Object Model
+** Hypertext Markup Language (HTML) ** is a document format for web pages, this format consists of tags (between <and>) with text. In addition to the standard HTML attributes, attributes can also be written with <script> that adds bits of JavaScript to the document. In this way, a web page becomes dynamic, and many more functionalities are possible.
 
-De structuur die de browser gebruikt om een document weer te geven heet de document object model (DOM). Het geeft aan hoe een webpagina is opgebouwd: html – head / body – title / h1 / p enzovoort. Je kan het zien als een boomstructuur: stam, takken, bladderen (node). Op deze manier kun je ook makkelijker door de DOM navigeren door gebruik te maken van firstChild, parentNode, Siblings enzovoort, deze elementen kunnen ook gemanipuleerd worden met behulp van JavaScript. 
+(Haverbeke, 2018e)
 
-Door gebruik te maken van parent, child en siblings kun je gemakkelijk gerelateerd aan elementen bepaalde wijzigingen doorvoeren. Maar er is ook een specifiekere manier, namelijk het toewijzen van ID’s. Door een ID te geven aan HTML-elementen kan je ze via JavaScript specifiek opzoeken met getElementById. De kracht hiervan is dat één enkel element aangepast wordt en daarbij is ook de zwakte besproken, omdat je zo niet een dynamische pagina hebt.
+# The Document Object Model
+The browser's structure to display a document is called the document object model (DOM). It indicates how a web page is structured: HTML - head / body - title / h1 / p and so on. You can see it as a tree structure: trunk, branches, peeling (node). This way you can also navigate the DOM more easily by using firstChild, parentNode, Siblings, and so on, these elements can also be manipulated using JavaScript.
 
-Vanuit de DOM wordt er een bepaalde styling meegegeven, er hoeft bijvoorbeeld niet aangegeven te worden dat een link een blauwe kleur heeft. Dit zijn standaard opmaak principes die altijd geïmplementeerd worden. Daarnaast kan er via Cascading Style Sheets nieuwe regels meegeven voor de vormgeving van een HTML-pagina. 
+By using parent, child and siblings you can easily make certain changes related to elements. But there is also a more specific way, namely assigning IDs. By giving an ID to HTML elements you can look them up specifically via JavaScript with getElementById. The strength of this is that a single element is adjusted and the weakness is also discussed because you do not have a dynamic page.
 
+A certain styling is given from the DOM, for example, it is not necessary to indicate that a link has a blue color. These are standard formatting principles that are always implemented. In addition, Cascading Style Sheets can provide new rules for the design of an HTML page.
+
+(Haverbeke, 2018f)
+
+# Handling events
+Event handlers are used to respond to events, they listen behind the scenes to which event is happening at that moment. Many JavaScript events are related to forms, where they use the input as a “button”. When a value is entered, nothing seems to happen. This is because there is no "built-in" behavior however, something does happen: a click event takes place (Feenstra, 2014). The click on the button will set this of not when the rest of the page is pressed. For a node with an onclick attribute, it’s the same.
+
+We also can see which mouse button was pressed for that, we need to look at the event object’s button property. If a button is pressed inside a paragraph all elements inside this paragraph will also see that that button was pressed. But the most specified handler (the one on the button) gets to go first. This is also called propagate, it works just like the DOM relations. First, the node where the event happens, then the parent node, and the document's root. With a target property, it is possible to also listen to a button on an outer node.
+
+There are many default actions build in the browser, if you want to change this normal behavior you can use a ‘preventDefault’.
+
+Currently, there are two types of ways to point at things on a screen: the use of a mouse and touchscreen. When you click the mouse button the events “mousedown” and “mouseup” come into play. Also, you can track the position of the mouse, for a hover or drag effect. 
+
+For the touch events you can track the “mousedown” and “mouseup” events, but you cannot track the position of the “mouse” or finger in this matter.
+
+There are many more events like scroll, focus, load, timers, etc. 
+
+(Haverbeke, 2018b)
+
+# HTTP and forms
+
+
+(Haverbeke, 2018d)
+
+# Higher order functions
+
+(Haverbeke, 2018c)
