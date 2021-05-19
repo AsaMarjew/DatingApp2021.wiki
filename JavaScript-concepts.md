@@ -1,24 +1,24 @@
 # Data Structures: Objects and Arrays
-** Data sets **
+**Data sets**
 The world is full of data that can be noted, but what do we do with all this data? To work with a lot of digital data, a way must first be found to structure and present this in the right way.
 
-** Properties **
+**Properties**
 A series of numbers is stored as text, the property of this object is now text. But with this series it is now difficult to calculate, we would first like to split the figures and define (adjust the property) to actual figures. Every JavaScript value (value) has a property, except for the values ​​null and undefined.
 Value.x gets the property of the name “x”.
 Value [x] evaluates the expression x from a string and converts it to a string.
 
-** Methods **
+**Methods**
 Properties with functions are called methods. Methods can perform certain functions to perform certain actions, often only the commands are visible and a lot happens behind the scenes.
 
-** Objects **
+**Objects**
 Just like arrays, objects have multiple variables, only now do they have a property and a property value.
 var car = {type: "Tesla", model: "S", color: "gray"};
 In this example, type is the property and Tesla is the property value. The value is bound to the property and can thus be called up, replaced, or added.
 
-** Statistics **
+**Statistics**
 Correlation is the measure of dependence between statistical variables (measure). JavaScript has built-in functions that can perform statistical calculations, including a large set of data.
 
-** Loops **
+**Loops**
 A loop is very useful when a task has to be repeated more often. For example, you can write code that automatically checks whether a variable is present in a sequence.
 for (i = 0; i <5; i ++) {
   text + = "The number is" + i + "<br>";
@@ -27,13 +27,13 @@ for (i = 0; i <5; i ++) {
 (Haverbeke, 2018a)
 
 # JavaScript and the Browser
-The ** Hypertext Transfer Protocol (HTTP) ** is a protocol for retrieving data between networks. HTTP treats the network as a flow in which pieces of data end up, these must be transported in the correct order and ultimately reach the correct destination. Translating this into the correct way is very difficult in practice.
+The **Hypertext Transfer Protocol (HTTP)** is a protocol for retrieving data between networks. HTTP treats the network as a flow in which pieces of data end up, these must be transported in the correct order and ultimately reach the correct destination. Translating this into the correct way is very difficult in practice.
 
-** Transmission Control Protocol (TCP) ** is a protocol that helps with this, it is a communication language that any device connected to the internet speaks. Computers can communicate with each other by listening and talking, they must connect to the same port. The listening computer is called the server and the connected computer is called the client.
+**Transmission Control Protocol (TCP)** is a protocol that helps with this, it is a communication language that any device connected to the internet speaks. Computers can communicate with each other by listening and talking, they must connect to the same port. The listening computer is called the server and the connected computer is called the client.
 
-The ** World Wide Web ** is a set of protocols that allow us to access web pages in the browser. Devices connected to the Web are assigned an IP address, a number that is required when sending messages to the machine.
+The **World Wide Web** is a set of protocols that allow us to access web pages in the browser. Devices connected to the Web are assigned an IP address, a number that is required when sending messages to the machine.
 
-** Hypertext Markup Language (HTML) ** is a document format for web pages, this format consists of tags (between <and>) with text. In addition to the standard HTML attributes, attributes can also be written with <script> that adds bits of JavaScript to the document. In this way, a web page becomes dynamic, and many more functionalities are possible.
+**Hypertext Markup Language (HTML)** is a document format for web pages, this format consists of tags (between <and>) with text. In addition to the standard HTML attributes, attributes can also be written with <script> that adds bits of JavaScript to the document. In this way, a web page becomes dynamic, and many more functionalities are possible.
 
 (Haverbeke, 2018e)
 
@@ -51,7 +51,7 @@ Event handlers are used to respond to events, they listen behind the scenes to w
 
 We also can see which mouse button was pressed for that, we need to look at the event object’s button property. If a button is pressed inside a paragraph all elements inside this paragraph will also see that that button was pressed. But the most specified handler (the one on the button) gets to go first. This is also called propagate, it works just like the DOM relations. First, the node where the event happens, then the parent node, and the document's root. With a target property, it is possible to also listen to a button on an outer node.
 
-There are many default actions build in the browser, if you want to change this normal behavior you can use a ‘preventDefault’.
+There are many default actions build in the browser, if you want to change this normal behavior you can use a 'preventDefault'.
 
 Currently, there are two types of ways to point at things on a screen: the use of a mouse and touchscreen. When you click the mouse button the events “mousedown” and “mouseup” come into play. Also, you can track the position of the mouse, for a hover or drag effect. 
 
