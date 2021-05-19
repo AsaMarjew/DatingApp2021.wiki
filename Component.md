@@ -1,4 +1,11 @@
 # Progressive enhancement
+Progressive enhancement forces Web developers to concentrate on building a website accessible, visible, and usable for multiple user agents. You can see progressive enhancement as a rock-solid foundation and later on adding layers of improvement (Mozilla, 2020). Maybe a better metaphor is a cake:
+
+![PE cake](https://github.com/AsaMarjew/DatingApp2021/blob/main/static/media/PE%20cake.png)
+
+* Inside is the base of the actual cake. The clean rock-solid layer, semantic HTML.
+* Second you get the glazing on top of the cake, the CSS, this makes everything nice and beautiful.
+* The last layer is JavaScript this will allow the eaters of the cake with enhanced usability, like blowing out the candles. (Dwyer, 2009)
 
 # Scope
 To understand a scope first we need to understand a variable. A variable is a container with a name used for storing information or value. They store data in memory that can later be accessed, or a value can be reassigned. The scope in JavaScript refers to the current context of a variable and says something about the accessibility. 
