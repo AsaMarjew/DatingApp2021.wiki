@@ -6,7 +6,7 @@
 * [Design & Styling](https://github.com/AsaMarjew/DatingApp2021/wiki/Design-&-Styling)
 # Configuration
 * [Version Control](https://github.com/AsaMarjew/DatingApp2021/wiki/Version-Control)
-* Text Editor
+* [Text Editor](https://github.com/AsaMarjew/DatingApp2021/wiki/Text-Editor)
 * [Command Line](https://github.com/AsaMarjew/DatingApp2021/wiki/Command-Line)
 * [Coding standards](https://github.com/AsaMarjew/DatingApp2021/wiki/Coding-standards)
 * Linters
