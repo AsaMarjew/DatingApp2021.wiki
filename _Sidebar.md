@@ -18,6 +18,6 @@
 * [JavaScript concepts](https://github.com/AsaMarjew/DatingApp2021/wiki/JavaScript-concepts)
 * [Component](https://github.com/AsaMarjew/DatingApp2021/wiki/Component)
 # Meta
-* Feedback
+* [Feedback](https://github.com/AsaMarjew/DatingApp2021/wiki/Feedback)
 * Progress
 * [Resources](https://github.com/AsaMarjew/DatingApp2021/wiki/Resources)
