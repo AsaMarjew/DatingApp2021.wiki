@@ -9,7 +9,7 @@
 * [Text Editor](https://github.com/AsaMarjew/DatingApp2021/wiki/Text-Editor)
 * [Command Line](https://github.com/AsaMarjew/DatingApp2021/wiki/Command-Line)
 * [Coding standards](https://github.com/AsaMarjew/DatingApp2021/wiki/Coding-standards)
-* Linters
+* [Linters](https://github.com/AsaMarjew/DatingApp2021/wiki/Formatters-en-Linters)
 * [Deployment](https://github.com/AsaMarjew/DatingApp2021/wiki/Deployment)
 # Server-side
 * [Templating engine](https://github.com/AsaMarjew/DatingApp2021/wiki/Templating-engine)
