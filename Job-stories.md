@@ -1,12 +1,22 @@
 A Job Story is a more evolved User Story but without assumptions and random casualties. The focus lies on the triggering event, situation, motivation and goal, and intended outcome. When _____ , I want to _____ , so I can _____ . (Klement, 2018)
 
 
-1. Filter Wanneer ik een profiel aangemaakt heb en andere profielen van andere gebruikers zie, wil ik de mogelijkheid hebben om te kunnen filtreren tussen deze profielen, zodat ik profielen zie die het beste bij mij aansluiten.
+1. Filter 
 
-2. Inloggen Wanneer een persoonlijk profiel heb aangemaakt, wil ik dat mijn gegevens veilig zijn en dat ik de mogelijkheid hebben om in te loggen op dit profiel, zodat ik een persoonlijke pagina heb waar ik mijn gegevens in kan zien.
+When I have created a profile and see other profiles of other users, I want to be able to filter between these profiles, so that I see profiles that suit me best.
 
-3. Chatten Wanneer ik een match heb gevonden, wil ik de mogelijheid hebben om te kunnen chatten met deze persoon, zodat ik hem of haar beter leer kennen.
+2. Log in 
 
-4. Match Wanneer ik gebruik maak van een dating app, wil ik dat de app mij suggesties geeft van een mogelijke match, zodat ik makkelijker de matches kan vinden en een connectie kan leggen.
+When I have created a personal profile, I want my data to be safe and to be able to log in to this profile, so that I have a personal page where I can see my data.
 
-5. Profiel (aanpassen) Wanneer ik gebruik maak van een dating app, wil ik een persoonlijk profiel kunnen maken en aanpassen, zodat ik gematched wordt op basis van mijn intresses.
+3. Chat 
+
+When I have found a match, I want to be able to chat with this person so that I can get to know him or her better.
+
+4. Match 
+
+When I use a dating app, I want the app to give me suggestions of a possible match, so that I can more easily find the matches and connect.
+
+5. Profile (customize)
+
+When I use a dating app, I want to be able to create and edit a personal profile, so that I am matched based on my interests.
