@@ -9,15 +9,13 @@
 * [Text Editor](https://github.com/AsaMarjew/DatingApp2021/wiki/Text-Editor)
 * [Command Line](https://github.com/AsaMarjew/DatingApp2021/wiki/Command-Line)
 * [Coding standards](https://github.com/AsaMarjew/DatingApp2021/wiki/Coding-standards)
-* [Linters](https://github.com/AsaMarjew/DatingApp2021/wiki/Formatters-en-Linters)
+* [Linters and formatters](https://github.com/AsaMarjew/DatingApp2021/wiki/Linters-and-formatters)
 * [Deployment](https://github.com/AsaMarjew/DatingApp2021/wiki/Deployment)
 # Server-side
 * [Templating engine](https://github.com/AsaMarjew/DatingApp2021/wiki/Templating-engine)
-* Database structure
 # Client-side
 * [JavaScript concepts](https://github.com/AsaMarjew/DatingApp2021/wiki/JavaScript-concepts)
 * [Component](https://github.com/AsaMarjew/DatingApp2021/wiki/Component)
 # Meta
 * [Feedback](https://github.com/AsaMarjew/DatingApp2021/wiki/Feedback)
-* Progress
 * [Resources](https://github.com/AsaMarjew/DatingApp2021/wiki/Resources)
