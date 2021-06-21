@@ -39,3 +39,17 @@
 * Why developers like EJS. (z.d.). StackShare. Geraadpleegd op 25 april 2021, van https://stackshare.io/ejs
 * Why developers like Mustache. (z.d.). StackShare. Geraadpleegd op 25 april 2021, van https://stackshare.io/mustache
 * Why developers like Pug. (z.d.). StackShare. Geraadpleegd op 25 april 2021, van https://stackshare.io/pug
+
+***
+
+* About Heroku | Heroku. (2021, 23 juni). Heroku. https://www.heroku.com/about
+* Application deployment and testing strategies. (z.d.). Google Cloud. Geraadpleegd op 20 juni 2021, van https://cloud.google.com/architecture/application-deployment-and-testing-strategies
+* Brackets - A modern code editor that understands web design. (z.d.). Brackets. Geraadpleegd op 20 juni 2021, van http://brackets.io/
+* JavaScript Coding Standards | Coding Standards Handbook. (z.d.). WordPress Developer Resources. Geraadpleegd op 20 juni 2021, van https://developer.wordpress.org/coding-standards/wordpress-coding-standards/javascript/
+* JavaScript Style Guide. (z.d.). W3Schools. Geraadpleegd op 20 juni 2021, van https://www.w3schools.com/js/js_conventions.asp
+* Microsoft. (z.d.). Prettier - Code formatter - Visual Studio Marketplace. Prettier. Geraadpleegd op 20 juni 2021, van https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode
+* Microsoft. (2016, 14 april). Visual Studio Code - Code Editing. Redefined. https://code.visualstudio.com/
+* OpenJS Foundation. (z.d.). ESLint. ESLint. Geraadpleegd op 20 juni 2021, van https://eslint.org/
+* Sublime Text - the sophisticated text editor for code, markup and prose. (z.d.). Sublime text. Geraadpleegd op 20 juni 2021, van https://www.sublimetext.com/
+* Sumo Logic, Inc. (2021, 1 juni). What is Software Deployment? Sumo Logic. https://www.sumologic.com/glossary/software-deployment/
+* Zeunert, M. (2015, 3 november). What are JavaScript linters? JavaScript Code Readability. https://www.codereadability.com/what-are-javascript-linters/
