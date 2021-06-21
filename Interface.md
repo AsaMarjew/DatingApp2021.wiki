@@ -2,9 +2,9 @@ The application, Matcheum, will be mobile-based. This is because users will have
 
 Here is a fast napkin quality wireframe visible of the matching application. 
 
-<img align="left" src="https://github.com/AsaMarjew/DatingApp2021/blob/main/static/media/Napkin%20wireframe1.png" height="300"/>
-<img align="center" src="https://github.com/AsaMarjew/DatingApp2021/blob/main/static/media/Napkin%20wireframe2.png" height="300"/>
-<img align="right" src="https://github.com/AsaMarjew/DatingApp2021/blob/main/static/media/Napkin%20wireframe3.png" height="300"/>
+<img align="left" src="https://github.com/AsaMarjew/DatingApp2021/blob/main/static/media/Napkin%20wireframe1.png" height="200"/>
+<img align="center" src="https://github.com/AsaMarjew/DatingApp2021/blob/main/static/media/Napkin%20wireframe2.png" height="200"/>
+<img align="right" src="https://github.com/AsaMarjew/DatingApp2021/blob/main/static/media/Napkin%20wireframe3.png" height="200"/>
 
 ***
 
