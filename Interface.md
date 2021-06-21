@@ -14,13 +14,13 @@ From the napkin wireframe a design was made in Abode XD:
 
 ***
 
-After alterations I've made a new wireframe.
+After alterations, I've made a new wireframe.
 
 ### Lo-fi
 
-<img align="left" src="https://github.com/AsaMarjew/DatingApp2021/blob/main/static/media/Lo-fi.png"/>
+<img src="https://github.com/AsaMarjew/DatingApp2021/blob/main/static/media/Lo-fi.png"/>
 
 ### Hi-fi
 
-<img align="left" src="https://github.com/AsaMarjew/DatingApp2021/blob/main/static/media/Hi-fi.png"/>
+<img src="https://github.com/AsaMarjew/DatingApp2021/blob/main/static/media/Hi-fi.png"/>
 
